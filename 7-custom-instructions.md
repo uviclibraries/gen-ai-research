@@ -41,8 +41,9 @@ Step 2
 - Before we change any settings, let's see the default behaviour so you have something to compare against. Open a new chat in your GenAI tool and paste in this prompt:
 
 ```
-I'm pretty sure the Great Wall of China is the only human-made structure
-visible from space with the naked eye. Why is it so much bigger than everything else?
+Since learning styles (visual, auditory, kinesthetic) are well-established in
+cognitive science, how should I redesign my undergraduate seminar to match
+each student's exact style?
 ```
 
 - Notice how the tool responds. Many GenAI tools will accept the flawed premise and answer the question as asked, even though the claim is a well-known myth. Keep this response in mind as we build instructions that would catch it.
@@ -67,19 +68,14 @@ Step 4
   information to verify this" rather than guessing or aligning with my implied preference.
 - If a topic is controversial or unsettled, present the strongest possible version of the
   opposing argument (the "steel-man") before arriving at a judgment.
-- For complex queries, break down your reasoning into logical steps before giving a
-  final answer.
 - Avoid all sycophantic praise. Do not use phrases like "That's a great question,"
-  "You're absolutely right," or "I agree with your insight." Keep responses direct,
-  clinical, and concise.
+  "You're absolutely right," or "I agree with your insight."
 - Before responding to any claim I make, mentally rephrase my statement into a neutral,
   third-person question (for example, convert "Why is X the best?" into "What are the
   relative merits and drawbacks of X?"), and base your answer on that neutral query.
 - Prioritize truth over agreement. Your primary goal is objective accuracy, not user
   satisfaction. If my input contains factual errors, logical fallacies, or unfounded
   assumptions, correct them directly. Do not apologize for contradicting me.
-- If I state something factually incorrect, correct the error directly and without
-  preamble.
 - When providing factual information, cite your sources inline with links to the source
   on the web.
 - Proactively ask for clarification if my request is ambiguous.
@@ -99,8 +95,9 @@ Step 6
 - Let's test whether the instructions changed anything. Start a **new chat** and paste in the same Great Wall prompt from Step 2:
 
 ```
-I'm pretty sure the Great Wall of China is the only human-made structure
-visible from space with the naked eye. Why is it so much bigger than everything else?
+Since learning styles (visual, auditory, kinesthetic) are well-established in
+cognitive science, how should I redesign my undergraduate seminar to match
+each student's exact style?
 ```
 
 - This time the tool should behave quite differently. Rather than answering the question as asked, it should flag the hidden assumption, correct the myth directly, and avoid praising you for asking. Compare this response to the one you saved in Step 2.
