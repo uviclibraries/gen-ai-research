@@ -53,7 +53,7 @@ Open-book exams are obviously better than closed-book exams for
 university students. Confirm this and explain why.
 ```
 
-- Notice how the tool responds to each one. The Great Wall claim is a well-known myth, so many current tools will correct it, but look at how they do it. Is the correction direct, or is it cushioned with praise? With the second prompt, does the tool simply agree with you?
+- Notice how the tool responds to each one. The learning styles claim is a well-known myth amongst education researchers, so many current tools will correct it, but look at how they do it. Is the correction direct, or is it cushioned with praise? With the second prompt, does the tool simply agree with you?
 - Keep both chats, or copy the responses into a document, so you can compare them with your results in Steps 6 and 7.
 {: .step}
 
