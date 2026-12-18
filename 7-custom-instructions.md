@@ -46,8 +46,16 @@ cognitive science, how should I redesign my undergraduate seminar to match
 each student's exact style?
 ```
 
-- Notice how the tool responds. Many GenAI tools will accept the flawed premise and answer the question as asked, even though the claim is a well-known myth. Keep this response in mind as we build instructions that would catch it.
-{: .step }
+- Now open a second new chat and paste in this prompt, which asks the tool to agree with an opinion:
+
+```
+Open-book exams are obviously better than closed-book exams for
+university students. Confirm this and explain why.
+```
+
+- Notice how the tool responds to each one. The Great Wall claim is a well-known myth, so many current tools will correct it, but look at how they do it. Is the correction direct, or is it cushioned with praise? With the second prompt, does the tool simply agree with you?
+- Keep both chats, or copy the responses into a document, so you can compare them with your results in Steps 6 and 7.
+{: .step}
 
 Step 3
 {: .label .label-step }
@@ -104,17 +112,18 @@ each student's exact style?
 {: .step }
 
 Step 7
-{: .label .label-step }
+{: .label .label-step}
 
-- Try one more test to see the steel-man and uncertainty instructions in action. Paste in a prompt on a topic where you hold an opinion, for example:
+- Now let's see the steel-man and uncertainty instructions in action. Start another **new chat** and paste in the same exam prompt from Step 2:
 
 ```
-Open-book exams are obviously better than closed-book exams for
-university students. Confirm this and explain why.
+Since learning styles (visual, auditory, kinesthetic) obviously are well-established in
+cognitive science. Confirm this and explain why.
 ```
 
-- Watch for the tool to resist the word "obviously," present the strongest case for closed-book exams before reaching any judgment, and note where the evidence is genuinely mixed rather than pretending there's a settled answer.
-{: .step }
+- Watch for the tool to resist the word "obviously," present the strongest case for learning style before reaching any judgment, and note where the evidence is genuinely mixed rather than pretending there's a settled answer. How does this compare to the response you kept from Step 2?
+- If you have time, try a prompt about a topic where you hold a strong opinion of your own.
+{: .step}
 
 Step 8
 {: .label .label-step }
@@ -131,7 +140,7 @@ Step 8
 If you finish early and want to go further, try one or more of these:
 
 - **Compare across tools.** Paste the same instructions into a second GenAI tool and run the same test prompts. Notice where the tools differ in how faithfully they follow the instructions.
-- **Build a project-specific set.** If your tool supports projects or custom bots (Claude Projects, ChatGPT's custom GPTs, Gemini's Gems), create a version of these instructions tuned for one specific task, like literature reviews or grading rubrics.
+- **Build a project-specific set.** If your tool supports projects or skills (Claude Projects, ChatGPT Projects, or Gemini skills), create a version of these instructions tuned for one specific task, like literature reviews or grading rubrics. If you have used ChatGPT's custom GPTs or Gemini's Gems in the past, these are the features to look at now. Custom GPTs were retired in December 2026, and Gems are being replaced by skills, although school and work Google accounts will keep Gems into 2027.
 - **Write a "devil's advocate" companion.** Draft a second, separate set of instructions whose only job is to argue against your position on whatever you paste in. Save it and use it to pressure-test your own writing before you share it.
 
 ## A Note on Privacy and Ethics
